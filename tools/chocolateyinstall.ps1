@@ -5,8 +5,8 @@ $unzipLocation = Join-Path -Path (Get-ToolsLocation) -ChildPath $env:ChocolateyP
 $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $unzipLocation
-  url           = 'https://download.cpuid.com/hwmonitor/hwmonitor_1.68.zip'
-  checksum      = '8888216170042c9be33771728521df046f6ceecbba397945c976e899570743a6'
+  url           = 'https://download.cpuid.com/hwmonitor/hwmonitor_1.69.zip'
+  checksum      = '496ef0ac85acbbb659b683b20603a8962ae6cb016f90dbe6adbec11a8ec41982'
   checksumType  = 'sha256'
 }
 Install-ChocolateyZipPackage @packageArgs
