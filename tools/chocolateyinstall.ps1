@@ -6,7 +6,7 @@ $packageArgs = @{
   packageName   = $env:ChocolateyPackageName
   unzipLocation = $unzipLocation
   url           = 'https://download.cpuid.com/hwmonitor/hwmonitor_1.69.zip'
-  checksum      = '496ef0ac85acbbb659b683b20603a8962ae6cb016f90dbe6adbec11a8ec41982'
+  checksum      = '75a08605e516cd158cd403d7414236c5e0bafc135c9fcc6ef4cc473781dab272'
   checksumType  = 'sha256'
 }
 Install-ChocolateyZipPackage @packageArgs
